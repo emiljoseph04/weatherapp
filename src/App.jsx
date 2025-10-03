@@ -55,6 +55,8 @@ function WeatherCard() {
           background: "rgba(32, 154, 225, 0.5)",
         }}
       >
+        <h4 className="text-center mb-4">WeatherWise</h4>
+
         <div className="d-flex mb-3">
           <input
             type="text"
@@ -78,6 +80,7 @@ function WeatherCard() {
             </div>
             <div className="text-center mb-4">
               <h2>{Math.round(weather.main.temp)}°C</h2>
+              <h6>{weather.weather[0].description}</h6>
               <h5>{weather.name}</h5>
             </div>
             <div className="d-flex justify-content-between">
